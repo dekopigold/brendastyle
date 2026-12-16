@@ -34,8 +34,8 @@ Autres photos [Unsplash](https://unsplash.com/) (licence Unsplash, usage commerc
 
 Photos du catalogue (« Sélection »), Unsplash également :
 
-- Wax Ankara Royal : [Eva Blue](https://unsplash.com/photos/SfPOkp6-2eA) ; Wax Rouge Soleil : [Ritojnan Mukherjee](https://unsplash.com/photos/aOIoI22C-bw)
-- Satin Champagne : [Susan Wilkinson](https://unsplash.com/photos/xfvK_J3u3M4) ; Tissus Rayés : [Beth Macdonald](https://unsplash.com/photos/N8tNYb9NXxc)
+- Batik Traditionnel : [Europeana](https://unsplash.com/photos/8Fqam2cow5M) ; Coton Uni Couleurs : [Moonstarious Project](https://unsplash.com/photos/H7I8mOX3K8s)
+- Satin Champagne : [Susan Wilkinson](https://unsplash.com/photos/xfvK_J3u3M4) ; Lin Naturel : [Maite Oñate](https://unsplash.com/photos/AXWyDjC_Y3U)
 - Press-on Amande Nude : [Caroline Badran](https://unsplash.com/photos/OIEU0eopPT4) ; Rouge Glossy : [photo koala](https://unsplash.com/photos/EXVM7w4b_lo)
 - Stiletto Noir : [de Aura](https://unsplash.com/photos/Y5P9SyEEQWM) ; Nail Art : [Ari Kurniawan](https://unsplash.com/photos/v9agFscJCIE) ; Set de Vernis : [Maria Lupan](https://unsplash.com/photos/sp6wzdYJ7QQ)
 
