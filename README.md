@@ -39,6 +39,7 @@ Photos du catalogue (« Sélection »), Unsplash également :
 - Press-on Amande Nude : [Caroline Badran](https://unsplash.com/photos/OIEU0eopPT4) ; Rouge Glossy : [photo koala](https://unsplash.com/photos/EXVM7w4b_lo)
 - Stiletto Noir : [de Aura](https://unsplash.com/photos/Y5P9SyEEQWM) ; Nail Art : [Ari Kurniawan](https://unsplash.com/photos/v9agFscJCIE) ; Set de Vernis : [Maria Lupan](https://unsplash.com/photos/sp6wzdYJ7QQ)
 - Section « Pose d’ongles » : [Giorgio Trovato](https://unsplash.com/photos/gb6gtiTZKB8) et [Anna Keibalo](https://unsplash.com/photos/T52vfZzQZ6E)
+- Fond du haut de l’accueil : [Kris Atomic](https://unsplash.com/photos/Xa8fX8bQCgs)
 
 ## Réalisation
 
