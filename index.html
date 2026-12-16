@@ -343,6 +343,30 @@ h2.title em{font-style:italic;font-weight:400;color:var(--hot);}
 .pstat-n{font-family:var(--serif);font-size:clamp(2rem,3.2vw,2.8rem);font-weight:500;line-height:1.05;color:var(--champagne);overflow-wrap:anywhere;}
 .pstat-t{margin-top:.6rem;font-size:.66rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.62);}
 
+/* POSE D'ONGLES (mise en avant) */
+.nails{position:relative;padding:clamp(5rem,9vw,8.5rem) 0;overflow:hidden;
+  background:radial-gradient(55% 70% at 0% 100%,rgba(232,131,154,.22),transparent 65%),linear-gradient(180deg,var(--soft),var(--cream));border-bottom:1px solid var(--line);}
+.nails::before{content:'';position:absolute;width:520px;height:520px;right:-200px;top:-220px;border-radius:50%;border:1px solid rgba(201,161,91,.3);pointer-events:none;}
+.nails-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,6vw,6rem);align-items:center;}
+.nails-art{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:1rem;align-items:end;}
+.nails-art figure{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:0 30px 60px -30px rgba(38,16,28,.55);}
+.nails-art img{width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 50%);}
+.nails-art .n1{aspect-ratio:3/4;}
+.nails-art .n2{aspect-ratio:3/4;margin-bottom:3rem;}
+.nails-badge{position:absolute;left:1rem;top:1rem;padding:.5rem 1rem;border-radius:999px;background:var(--deep);color:var(--champagne);
+  font-size:.62rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;}
+.nails-copy h2.title{margin-bottom:1.3rem;}
+.nails-lead{font-size:1rem;font-weight:300;line-height:1.8;color:var(--muted);max-width:32rem;margin-bottom:1.8rem;}
+.nails-list{display:grid;gap:.9rem;margin-bottom:2rem;}
+.nails-list li{display:flex;align-items:baseline;gap:.9rem;font-size:.95rem;color:var(--ink);}
+.nails-list li::before{content:'\2726';color:var(--gold-lo);font-size:.8rem;flex:none;}
+.nails-info{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2.2rem;}
+.nails-info .pill{color:var(--deep);border-color:rgba(164,126,54,.45);}
+.nails-btns{display:flex;flex-wrap:wrap;gap:1rem;}
+.btn-line{color:var(--deep);background:transparent;border:1px solid rgba(36,24,32,.35);}
+.btn-line:hover{border-color:var(--deep);background:rgba(36,24,32,.05);transform:translateY(-3px);}
+.hero-badge a{color:inherit;text-decoration:none;}
+
 /* RENDEZ-VOUS */
 .rdv{position:relative;padding:clamp(5rem,9vw,8.5rem) 0;background:var(--paper);border-bottom:1px solid var(--line);overflow:hidden;}
 .rdv::before{content:'';position:absolute;width:560px;height:560px;left:-220px;bottom:-260px;border-radius:50%;
@@ -494,6 +518,9 @@ footer::before{content:'';position:absolute;left:0;right:0;top:0;height:1px;back
   .about-content{padding:3rem var(--gutter) 4.5rem;}
   .promo-grid{grid-template-columns:1fr;}
   .rdv-grid{grid-template-columns:1fr;}
+  .nails-grid{grid-template-columns:1fr;}
+  .nails-art{max-width:520px;}
+  .nails-lead{max-width:none;}
   .rdv-lead{max-width:none;}
   .f-grid{grid-template-columns:1fr 1fr;gap:2.6rem 1.6rem;}
   .f-grid>div:first-child{grid-column:1/-1;}
@@ -522,6 +549,9 @@ footer::before{content:'';position:absolute;left:0;right:0;top:0;height:1px;back
   .af-num{font-size:2.2rem;}
   .pstat{padding:1.5rem 1.1rem;}
   .rdv-form{grid-template-columns:1fr;}
+  .nails-art .n2{margin-bottom:2rem;}
+  .nails-btns{flex-direction:column;}
+  .nails-btns .btn{width:100%;}
   .pstat-n{font-size:1.55rem;}
   .f-bottom{flex-direction:column;align-items:flex-start;}
 }
@@ -560,6 +590,7 @@ footer::before{content:'';position:absolute;left:0;right:0;top:0;height:1px;back
     <a href="#top" class="logo" aria-label="BrendaSTYLE, retour en haut">Brenda<span>STYLE</span><small>Lomé</small></a>
     <nav class="menu-wrap" aria-label="Navigation principale">
       <ul class="nav-menu">
+        <li><a href="#pose-ongles">Pose d’ongles</a></li>
         <li><a href="#rendez-vous">Rendez-vous</a></li>
         <li class="ap-deroule ap-deroule--plat">
           <a href="#products" data-filter="all">Collection</a>
@@ -589,7 +620,7 @@ footer::before{content:'';position:absolute;left:0;right:0;top:0;height:1px;back
 <section class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="hero-badge rise d1">Nouvelle collection disponible</p>
+      <p class="hero-badge rise d1"><a href="#pose-ongles">Nouveau : pose d’ongles en boutique</a></p>
       <p class="hero-loc rise d2">
         <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>
         Adidogomé, Lomé — Commande sur WhatsApp
@@ -637,6 +668,7 @@ footer::before{content:'';position:absolute;left:0;right:0;top:0;height:1px;back
 <div class="marquee" aria-hidden="true">
   <div class="mtrack">
     <span>Tissus wax premium</span><span class="gem">✦</span>
+    <span>Pose d’ongles sur rendez-vous</span><span class="gem">✦</span>
     <span>Press-on nails tendance</span><span class="gem">✦</span>
     <span>Satin &amp; tissus brodés</span><span class="gem">✦</span>
     <span>Adidogomé · Lomé</span><span class="gem">✦</span>
@@ -644,6 +676,7 @@ footer::before{content:'';position:absolute;left:0;right:0;top:0;height:1px;back
     <span>Commande sur WhatsApp</span><span class="gem">✦</span>
     <span>Rendez-vous en toute sécurité</span><span class="gem">✦</span>
     <span>Tissus wax premium</span><span class="gem">✦</span>
+    <span>Pose d’ongles sur rendez-vous</span><span class="gem">✦</span>
     <span>Press-on nails tendance</span><span class="gem">✦</span>
     <span>Satin &amp; tissus brodés</span><span class="gem">✦</span>
     <span>Adidogomé · Lomé</span><span class="gem">✦</span>
@@ -652,6 +685,41 @@ footer::before{content:'';position:absolute;left:0;right:0;top:0;height:1px;back
     <span>Rendez-vous en toute sécurité</span><span class="gem">✦</span>
   </div>
 </div>
+
+<!-- ══ POSE D'ONGLES (mise en avant) ═══════════════════════════
+     À confirmer avec Brenda : tarif et durée de la pose (à ajouter dans
+     .nails-info), photos de ses propres poses pour remplacer les images. -->
+<section class="nails" id="pose-ongles" aria-labelledby="nails-title">
+  <div class="wrap nails-grid">
+    <div class="nails-art reveal">
+      <figure class="n1" style="--pos:50% 40%">
+        <img src="images/web/ongles-amande.jpg" width="962" height="1280" loading="lazy" alt="Main aux ongles amande nude, décorés d’une fleur et de strass dorés">
+        <span class="nails-badge">Sur rendez-vous</span>
+      </figure>
+      <figure class="n2" style="--pos:50% 45%">
+        <img src="images/web/ongles-french.jpg" width="832" height="1216" loading="lazy" alt="Mains aux ongles French noirs, entourées de pinceaux et de fleurs">
+      </figure>
+    </div>
+    <div class="nails-copy reveal d2">
+      <div class="eyebrow">Notre spécialité</div>
+      <h2 class="title" id="nails-title">La pose d’ongles,<br><em>signée Brenda</em></h2>
+      <p class="nails-lead">Brenda pose vos press-on nails à la boutique d’Adidogomé. Vous choisissez ensemble la forme, la longueur et la couleur, et vous repartez avec des mains prêtes à briller.</p>
+      <ul class="nails-list">
+        <li>Amande, carrée, French ou nail art sur mesure</li>
+        <li>Pose à la boutique, sur rendez-vous</li>
+        <li>Nouveaux modèles chaque semaine sur TikTok</li>
+      </ul>
+      <div class="nails-info">
+        <span class="pill">Adidogomé, Lomé</span>
+        <span class="pill">Tarif sur demande</span>
+      </div>
+      <div class="nails-btns">
+        <a href="#rendez-vous" class="btn btn-rdv" data-service="Pose de press-on nails">Réserver ma pose</a>
+        <a href="#products" class="btn btn-line" data-filter="ongles">Voir les modèles</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- ══ RÉASSURANCE ══════════════════════════════════════════════ -->
 <section class="trust" id="reassurance" aria-label="Nos engagements">
@@ -1085,7 +1153,7 @@ footer::before{content:'';position:absolute;left:0;right:0;top:0;height:1px;back
   /* barre de navigation : fond au défilement, progression, section active, repli sur mobile */
   var nav=$('#nav'),menu=$('.nav-menu'),menuLinks=$$('.nav-menu a'),currentFilter='all',lastY=0,activeLink=null;
   var mobileMQ=window.matchMedia('(max-width:900px)');
-  var spyTargets=[{id:'about',sel:'a[href="#about"]'},{id:'rendez-vous',sel:'a[href="#rendez-vous"]'},{id:'contact',sel:'a[href="#contact"]'},{id:'products'}];
+  var spyTargets=[{id:'pose-ongles',sel:'a[href="#pose-ongles"]'},{id:'about',sel:'a[href="#about"]'},{id:'rendez-vous',sel:'a[href="#rendez-vous"]'},{id:'contact',sel:'a[href="#contact"]'},{id:'products'}];
   function linkFor(t){
     if(t.id==='products')return currentFilter==='all'?null:$('.nav-menu a[data-filter="'+currentFilter+'"]');
     return $('.nav-menu '+t.sel);
@@ -1225,6 +1293,12 @@ footer::before{content:'';position:absolute;left:0;right:0;top:0;height:1px;back
   });
 
   /* prise de rendez-vous : la demande part sur WhatsApp, déjà rédigée */
+  // « Réserver ma pose » : présélectionne le service dans le formulaire
+  $$('[data-service]').forEach(function(a){a.addEventListener('click',function(){
+    var sel=$('#rdv-service');if(!sel)return;
+    for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===a.dataset.service){sel.selectedIndex=i;break;}}
+  });});
+
   var rdv=$('#rdv-form');
   if(rdv){
     var rdvDate=$('#rdv-date'),rdvHeure=$('#rdv-heure');
