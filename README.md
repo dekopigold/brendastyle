@@ -40,6 +40,7 @@ Photos du catalogue (« Sélection »), Unsplash également :
 - Stiletto Noir : [de Aura](https://unsplash.com/photos/Y5P9SyEEQWM) ; Nail Art : [Ari Kurniawan](https://unsplash.com/photos/v9agFscJCIE) ; Set de Vernis : [Maria Lupan](https://unsplash.com/photos/sp6wzdYJ7QQ)
 - Section « Pose d’ongles » : [Giorgio Trovato](https://unsplash.com/photos/gb6gtiTZKB8) et [Anna Keibalo](https://unsplash.com/photos/T52vfZzQZ6E)
 - Fond du haut de l’accueil : [Kris Atomic](https://unsplash.com/photos/Xa8fX8bQCgs)
+- « Nos univers » : tissus [Bernd Dittrich](https://unsplash.com/photos/mAktH366U_k), press-on [Jenn Causing](https://unsplash.com/photos/i_HQ8CFcyfE), vernis [H&CO](https://unsplash.com/photos/OpjlRo-31SI), satin [Nataliya Melnychuk](https://unsplash.com/photos/KnjhQGer2_Y)
 
 ## Réalisation
 
